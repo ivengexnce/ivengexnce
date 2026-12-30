@@ -1,14 +1,14 @@
 ## 🧠 Live Dev Activity
 
-> Auto-updated every 24 hours via GitHub Actions · Last sync: **December 29, 2026 at 06:44 UTC**
+> Auto-updated every 24 hours via GitHub Actions · Last sync: **December 30, 2026 at 05:49 UTC**
 
 ### 📡 Latest Action
-**Pushed code** in `ivengexnce/gaddha-alert` on **December 27, 2026 at 17:09 UTC**
+**Pushed code** in `ivengexnce/product_predictor_AI` on **December 29, 2026 at 16:12 UTC**
 
 ### 📊 Quick Stats
 | Metric | Count |
 |--------|-------|
-| Public Repos | 19 |
+| Public Repos | 26 |
 | Total Stars Earned | 0 |
 | Total Forks | 2 |
 | Followers | 2 |
@@ -16,16 +16,16 @@
 ### 🔥 Recent Activity Feed
 | Date | Action | Repository |
 |------|--------|------------|
-| Dec 27 | pushed code | [gaddha-alert](https://github.com/ivengexnce/gaddha-alert) |
-| Dec 28 | pushed code | [gaddha-alert](https://github.com/ivengexnce/gaddha-alert) |
-| Dec 26 | pushed code | [bantai](https://github.com/ivengexnce/bantai) |
-| Dec 27 | created a branch/repo | [gaddha-alert](https://github.com/ivengexnce/gaddha-alert) |
-| Dec 26 | pushed code | [bantai](https://github.com/ivengexnce/bantai) |
+| Dec 29 | pushed code | [product_predictor_AI](https://github.com/ivengexnce/product_predictor_AI) |
+| Dec 29 | created a branch/repo | [dsa-visualiser-complexity-analyser](https://github.com/ivengexnce/dsa-visualiser-complexity-analyser) |
+| Dec 29 | created a branch/repo | [multi-turn-conversational-ai](https://github.com/ivengexnce/multi-turn-conversational-ai) |
+| Dec 29 | created a branch/repo | [ml-pipeline-api-deployment](https://github.com/ivengexnce/ml-pipeline-api-deployment) |
+| Dec 29 | pushed code | [realtime-collaborative-task-manager](https://github.com/ivengexnce/realtime-collaborative-task-manager) |
 
 ### 🏆 Top Repositories
 | Repository | Description | Stars | Language |
 |------------|-------------|-------|----------|
-| [gaddha-alert](https://github.com/ivengexnce/gaddha-alert) | Vehicle-mounted device that detects potholes, warns road users and tracks repairs | — | Dart |
-| [bantai](https://github.com/ivengexnce/bantai) | Self-hosted agentic AI with Mumbai Tapori personality — 10-tool agent, local RAG, LoRA fine-tuning, zero cloud APIs. Next.js · Node.js · Ollama | — | TypeScript |
-| [interview_assessment-task_manager](https://github.com/ivengexnce/interview_assessment-task_manager) | No description | — | TypeScript |
-| [cinematch](https://github.com/ivengexnce/cinematch) | Movie recommendation app — Flutter + ML | — | Dart |
+| [eventora](https://github.com/ivengexnce/eventora) | EVENTORA — GenAI-powered celebration and event planning companion. Next.js · TypeScript | — | TypeScript |
+| [product_predictor_AI](https://github.com/ivengexnce/product_predictor_AI) | Smart Demand Forecasting AI — Retail ML forecasting engine with FastAPI & Docker | — | Python |
+| [dsa-visualiser-complexity-analyser](https://github.com/ivengexnce/dsa-visualiser-complexity-analyser) | DSA Visualiser with Algorithm Complexity Analyser — React 19, TypeScript & Chart.js Big-O visualization | — | TypeScript |
+| [ml-pipeline-api-deployment](https://github.com/ivengexnce/ml-pipeline-api-deployment) | End-to-End ML Pipeline with API Deployment — Scikit-Learn classification pipeline & Flask REST API | — | Python |
